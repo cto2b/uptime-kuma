@@ -36,6 +36,7 @@ class Opsgenie extends NotificationProvider {
                     alias: notificationTestAlias,
                     source: "Uptime Kuma",
                     priority: "P5",
+                    og_priority: "P5",
                 };
 
                 return this.post(notification, opsgenieAlertsUrl, data);
@@ -48,6 +49,7 @@ class Opsgenie extends NotificationProvider {
                     description: msg,
                     source: "Uptime Kuma",
                     priority: `P${priority}`,
+                    og_priority: `P${priority}`,
                 };
 
                 return this.post(notification, opsgenieAlertsUrl, data);
